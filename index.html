@@ -216,6 +216,51 @@ footer .wrap{display:grid;gap:10px}
 .sticky .p span{font-size:12.5px;color:#b9c8e8}
 .sticky .cta{flex:1;padding:14px 16px;font-size:17px;min-height:54px}
 @media(min-width:900px){.sticky{display:none}}
+/* captura de leads */
+.lead-sec{background:linear-gradient(165deg,#0b2a63,var(--navy) 75%);color:#fff}
+.lead-sec h2{color:#fff}
+.lead-grid{display:grid;gap:36px;align-items:center;margin-top:8px}
+@media(min-width:900px){.lead-grid{grid-template-columns:.8fr 1.2fr}}
+.lead-grid figure{margin:0}
+.lead-grid figure img{width:100%;max-width:380px;height:auto;border-radius:18px;display:block;margin:0 auto;
+  box-shadow:0 24px 60px rgba(0,0,0,.5);border:3px solid rgba(255,196,0,.35)}
+.lead-grid figcaption{font-size:13.5px;color:#93a7cf;text-align:center;margin-top:10px}
+.lead-confront{font-size:21px;font-weight:700;color:#fff;margin:14px 0 10px;line-height:1.35}
+.lead-confront em{font-style:normal;color:var(--yellow)}
+.lead-txt{color:#c9d6f2;font-size:16.5px}
+.lead-txt b{color:#fff}
+.wa-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:#1faa55;color:#fff;
+  font-weight:800;font-size:19px;text-decoration:none;padding:18px 28px;border-radius:14px;min-height:60px;text-align:center;
+  box-shadow:0 6px 0 #12713a;transition:transform .12s,box-shadow .12s;margin-top:22px}
+.wa-btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #12713a}
+.wa-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #12713a}
+.wa-btn svg{flex:none}
+.lead-or{display:flex;align-items:center;gap:14px;color:#93a7cf;font-size:14px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.1em;margin:26px 0 18px}
+.lead-or::before,.lead-or::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.2)}
+#lead-form{display:grid;gap:14px}
+@media(min-width:700px){#lead-form{grid-template-columns:1fr 1fr}#lead-form .full{grid-column:1/-1}}
+#lead-form label{font-weight:700;font-size:15px;color:#d5e0f5;display:block}
+#lead-form input{width:100%;margin-top:6px;padding:15px 16px;font-size:17px;font-weight:600;border:2px solid rgba(255,255,255,.25);
+  border-radius:12px;font-family:inherit;color:#fff;background:rgba(255,255,255,.07);min-height:56px}
+#lead-form input::placeholder{color:#7e93bd;font-weight:500}
+#lead-form input:focus{outline:none;border-color:var(--yellow);background:rgba(255,255,255,.1)}
+#lead-form input[aria-invalid="true"]{border-color:#ff7a6e}
+#lead-form button{cursor:pointer;border:none;width:100%;font-family:inherit}
+.lead-err{display:none;background:rgba(217,45,32,.18);border:1px solid #ff7a6e;color:#ffd9d4;
+  border-radius:12px;padding:12px 16px;font-size:15px;font-weight:600}
+.lead-ok{display:none;background:rgba(14,159,110,.2);border:1.5px solid #2ecc8f;color:#d3f8e3;
+  border-radius:14px;padding:20px;font-size:17px;font-weight:700;line-height:1.45}
+.lead-consent{font-size:13.5px;color:#93a7cf;margin-top:14px;line-height:1.5}
+.capture-final{background:var(--yellow);color:var(--navy);text-align:center}
+.capture-final h2{color:var(--navy)}
+.capture-final .lead{color:#5c4700;margin-left:auto;margin-right:auto}
+.capture-final .lead b{color:var(--navy)}
+.capture-final .wa-btn{max-width:520px;margin:28px auto 0;background:#128c4a;box-shadow:0 6px 0 #0b5c30}
+.capture-final .wa-btn:hover{box-shadow:0 8px 0 #0b5c30}
+.capture-final .alt{margin-top:18px;font-size:16px;font-weight:600}
+.capture-final .alt a{color:var(--navy);font-weight:800}
+@media(prefers-reduced-motion:reduce){.wa-btn{transition:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
 </style>
 </head>
@@ -224,7 +269,7 @@ footer .wrap{display:grid;gap:10px}
 <div class="topbar">
   <div class="wrap">
     <div class="brand">Motoristas<span>.app.br</span></div>
-    <div>Pré-venda até <b>25/12/2026</b> · quem entra depois paga R$ 67 pelo mesmo pacote</div>
+    <div>Pré-venda até <b>25/12/2026</b> · depois, R$ 67 pelo mesmo pacote. Decide agora ou paga mais depois.</div>
   </div>
 </div>
 
@@ -234,19 +279,19 @@ footer .wrap{display:grid;gap:10px}
     <div>
       <span class="tag">Para quem cansou de rodar no escuro · Uber · 99 · inDrive</span>
       <h1>Você roda 12 horas. Todo mundo fatura. <em>Só você não sabe quanto lucrou.</em></h1>
-      <p class="sub">O app fatura. O posto fatura. A oficina fatura. E você fecha o mês sem saber se trabalhou para você ou para os outros. <b>Reclamar não paga IPVA. Conta paga.</b> Em <b>7 dias</b>, o <b>Lucro por Hora</b> te mostra seu <b>lucro real por hora</b> e fecha os <b>3 vazamentos</b> que comem seu mês — sem planilha, sem parar de rodar.</p>
+      <p class="sub">O app sabe quanto você vale. O posto sabe. A oficina sabe. <b>Todo mundo sabe quanto você vale. Menos você.</b> Você fecha o mês sem saber se trabalhou para você ou para os outros — e reclama. <b>Reclamar do app não muda seu mês. Nunca mudou. Conta muda.</b> Em <b>7 dias</b>, o <b>Lucro por Hora</b> te mostra seu <b>lucro real por hora</b> e fecha os <b>3 vazamentos</b> que comem seu mês. Sem planilha. Sem parar de rodar. Sem desculpa.</p>
       <div class="price-line">
         <span class="from">R$ 142,90</span>
         <span class="to">R$ 47</span>
         <span class="note">na pré-venda, com <b>12 meses do app Motoristas incluídos</b></span>
       </div>
-      <a class="cta cta-col" href="https://pay.kiwify.com.br/LSO3uz3">Quero saber meu lucro por hora<small>Pagamento seguro via Kiwify · Pix, cartão ou boleto</small></a>
+      <a class="cta cta-col" href="https://pay.kiwify.com.br/LSO3uz3">Descobre teu lucro por hora<small>Pagamento seguro via Kiwify · Pix, cartão ou boleto</small></a>
       <ul class="checks">
         <li>Acesso imediato: boas-vindas, ativação, M0 e M4 já liberados</li>
         <li>12 meses de app incluídos — sem cartão, sem cobrança automática</li>
         <li>Garantia de 7 dias: não serviu, reembolso total</li>
       </ul>
-      <p class="micro" style="text-align:left">Direto ao ponto: isto é conhecimento e controle sobre o seu dinheiro. Não é promessa de renda — quem promete isso está te enganando.</p>
+      <p class="micro" style="text-align:left">Direto ao ponto: isto é conhecimento e controle sobre o teu dinheiro. Não é promessa de renda — quem promete isso está te enganando. Para de rodar no escuro.</p>
     </div>
     <figure>
       <img src="assets/capa.jpg" alt="Capa do minicurso Lucro por Hora: motorista de aplicativo no carro olhando o celular, com o título “Descubra quanto você lucra de verdade por hora — faça a conta”" width="1100" height="1100">
@@ -276,7 +321,7 @@ footer .wrap{display:grid;gap:10px}
       </div>
     </div>
     <p class="source">Fontes: IBGE, PNAD Contínua 2025 (renda, valor por hora e jornada dos motoristas de aplicativo); Ipea (queda da renda média dos motoristas entre 2012–2015 e 2022).</p>
-    <div class="callout">O aplicativo mostra quanto você <b>faturou</b>. Ele nunca vai mostrar quanto <b>sobrou</b> — depois da gasolina, do pneu, da manutenção e da taxa. Essa conta é sua. Ou você faz, ou continua trabalhando para os outros achando que está ganhando.</div>
+    <div class="callout">O aplicativo mostra quanto você <b>faturou</b>. Ele nunca vai mostrar quanto <b>sobrou</b> — depois da gasolina, do pneu, da manutenção e da taxa. Não é interesse dele. É o teu. Essa conta é tua: <b>ou você faz, ou continua trabalhando para os outros achando que está ganhando.</b></div>
   </div>
 </section>
 
@@ -285,7 +330,7 @@ footer .wrap{display:grid;gap:10px}
   <div class="wrap">
     <span class="kicker">Para onde seu dinheiro foge</span>
     <h2>Os 3 vazamentos que comem seu mês</h2>
-    <p class="lead">Seu dinheiro não some por mágica. Ele vaza em três lugares — os mesmos para quase todo motorista. Nenhum deles aparece no extrato do aplicativo. É por isso que você reclama e nada muda: você está olhando para o lugar errado.</p>
+    <p class="lead">Teu dinheiro não some por mágica. Ele vaza em três lugares — os mesmos para quase todo motorista. Nenhum aparece no extrato do aplicativo. É por isso que você reclama e nada muda: você está olhando para o lugar errado, enquanto o app, o posto e a oficina lucram com você no escuro.</p>
     <div class="leaks">
       <article class="leak">
         <div class="num">1</div>
@@ -303,7 +348,7 @@ footer .wrap{display:grid;gap:10px}
         <p>A taxa de serviço é variável por corrida — a Uber declara média de cerca de 20%. O que o passageiro paga, o que o app mostra e o que cai na sua conta são três números diferentes. Quem confunde os três acha que ganhou o que nunca viu.</p>
       </article>
     </div>
-    <a class="cta" style="max-width:520px;margin:36px auto 0" href="https://pay.kiwify.com.br/LSO3uz3">Quero fechar esses 3 vazamentos — R$ 47</a>
+    <a class="cta" style="max-width:520px;margin:36px auto 0" href="https://pay.kiwify.com.br/LSO3uz3">Fecha os 3 vazamentos — R$ 47</a>
     <p class="micro">Pré-venda até 25/12/2026 · depois R$ 67 · garantia de 7 dias</p>
   </div>
 </section>
@@ -313,7 +358,7 @@ footer .wrap{display:grid;gap:10px}
   <div class="wrap">
     <span class="kicker">Mudança de pensamento</span>
     <h2>A maioria roda no escuro. Você vai rodar sabendo.</h2>
-    <p class="lead">Enquanto o grupo reclama do app, da gasolina e do passageiro, o motorista que conhece a própria conta joga outro jogo. Não é sorte. Não é o carro. É conhecimento — e conhecimento se aprende, se usa e se compartilha.</p>
+    <p class="lead">Enquanto o grupo reclama do app, da gasolina e do passageiro, o motorista que sabe o próprio número joga outro jogo: <b>não aceita qualquer corrida, não roda qualquer horário</b> e vira referência no grupo. Não é sorte. Não é o carro. É conhecimento — e conhecimento se aprende, se usa e se compartilha.</p>
     <div class="edge">
       <article class="edge-card">
         <div class="who">Quem sabe, escolhe</div>
@@ -371,7 +416,7 @@ footer .wrap{display:grid;gap:10px}
     </div>
 
     <div class="calc">
-      <h3>Encara a conta agora. Com os seus números.</h3>
+      <h3>Encara a conta agora. Com os teus números.</h3>
       <p>Sua última semana, sem maquiagem: quanto sobrou de verdade — depois de gasolina e custos — e quantas horas você rodou? Se você não sabe responder, já tem sua resposta.</p>
       <div class="calc-grid">
         <label>Sobrou na semana (R$)
@@ -390,8 +435,47 @@ footer .wrap{display:grid;gap:10px}
   </div>
 </section>
 
+
+<!-- 5B CAPTURA DE LEADS -->
+<section class="lead-sec on-dark" id="receba">
+  <div class="wrap">
+    <div class="lead-grid">
+      <figure>
+        <img src="assets/isca-3-vazamentos.jpg" alt="Imagem “Os 3 vazamentos do seu mês”: o custo invisível de cada km, a corrida longa que paga mal a sua hora e o valor do app diferente do valor que cai, com a fórmula lucro por hora igual a sobra da semana dividida pelas horas rodadas" width="1080" height="1350" loading="lazy">
+        <figcaption>Essa imagem, no teu celular. Para guardar, reler e mandar para o motorista que ainda roda no escuro.</figcaption>
+      </figure>
+      <div>
+        <span class="kicker">Grátis · direto no teu celular</span>
+        <h2>Receba os 3 vazamentos</h2>
+        <p class="lead-confront">Antes de comprar qualquer coisa: <em>descobre onde teu dinheiro vaza.</em></p>
+        <p class="lead-txt">Deixa teu contato e recebe a imagem <b>“Os 3 vazamentos do seu mês”</b> — os três lugares por onde teu dinheiro foge sem aparecer no extrato do app. Você entra também para os <b>avisos de lançamento</b> do Motoristas: <b>atualizações, módulos novos e sistemas</b> — quem está na lista sabe primeiro, sem depender do alcance do Instagram.</p>
+        <a class="wa-btn" href="#lead-form" data-wa-pending="1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.16 6.46 6.6 2.02 12.05 2.02c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
+          Receber no WhatsApp
+        </a>
+        <div class="lead-or">ou deixa teu contato</div>
+        <form id="lead-form" action="https://docs.google.com/forms/d/e/1FAIpQLScw4JynyVI5kROrb3Pd7ICPbqf9Yj2mxINsZtIBwf2HjFOlcQ/formResponse" method="post" novalidate>
+          <label>Teu nome
+            <input name="entry.692135819" type="text" autocomplete="name" placeholder="Como te chamam no grupo" required>
+          </label>
+          <label>Teu WhatsApp (com DDD)
+            <input name="entry.1182355553" type="tel" autocomplete="tel" inputmode="tel" placeholder="(21) 99999-9999" required>
+          </label>
+          <label class="full">Teu e-mail
+            <input name="entry.1502753573" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com" required>
+          </label>
+          <div class="lead-err full" id="lead-err" role="alert"></div>
+          <button class="cta full" type="submit">Quero receber</button>
+        </form>
+        <div class="lead-ok" id="lead-ok" role="status">Recebido. A isca chega no seu WhatsApp/e-mail e você entra para os avisos de lançamento.</div>
+        <p class="lead-consent">Você recebe a isca e avisos de lançamentos e atualizações do Motoristas. Sem spam. Saia quando quiser.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- 6 CAPÍTULOS -->
-<section style="padding-top:8px">
+<section>
   <div class="wrap">
     <span class="kicker">O minicurso</span>
     <h2>6 capítulos. Na ordem em que o dinheiro some.</h2>
@@ -452,7 +536,7 @@ footer .wrap{display:grid;gap:10px}
         <div class="pre">Pré-venda até 25/12/2026</div>
         <div class="big"><small>R$</small> 47</div>
         <p class="after">Depois da pré-venda, o preço sobe para <s>R$ 67</s> — e o pacote continua valendo R$ 142,90.</p>
-        <a class="cta cta-col" href="https://pay.kiwify.com.br/LSO3uz3">Quero saber meu lucro por hora<small>Você será levado ao checkout seguro da Kiwify</small></a>
+        <a class="cta cta-col" href="https://pay.kiwify.com.br/LSO3uz3">Descobre teu lucro por hora<small>Você será levado ao checkout seguro da Kiwify</small></a>
         <div class="pay" aria-label="Formas de pagamento">
           <span>Pix</span><span>Cartão em até 12x</span><span>Boleto</span>
         </div>
@@ -540,10 +624,25 @@ footer .wrap{display:grid;gap:10px}
 <!-- 10 CTA FINAL -->
 <section class="final on-dark">
   <div class="wrap">
-    <h2>Daqui a 30 dias, você vai estar <em>reclamando de novo</em> — ou explicando a conta para os outros.</h2>
+    <h2>Daqui a 30 dias, você vai estar <em>reclamando de novo</em> — ou explicando a conta para os outros. Para de rodar no escuro.</h2>
     <p class="lead">O mês vai passar de qualquer jeito. A gasolina vai continuar cara. O app vai continuar mostrando faturamento. A única coisa que muda é você: saber quanto vale sua hora ou seguir rodando no escuro. A pré-venda de R$ 47 — com 12 meses de app incluídos — termina em 25/12/2026. Depois, R$ 67.</p>
-    <a class="cta cta-col" href="https://pay.kiwify.com.br/LSO3uz3">Quero saber meu lucro por hora — R$ 47<small>Pix, cartão em até 12x ou boleto · garantia de 7 dias</small></a>
+    <a class="cta cta-col" href="https://pay.kiwify.com.br/LSO3uz3">Descobre teu lucro por hora — R$ 47<small>Pix, cartão em até 12x ou boleto · garantia de 7 dias</small></a>
     <p class="micro">Acesso imediato ao material inicial · ativação do app em até 24h úteis</p>
+  </div>
+</section>
+
+<!-- 10B CAPTURA FINAL -->
+<section class="capture-final">
+  <div class="wrap">
+    <span class="kicker">Para quem ainda não entrou</span>
+    <h2>Não vai entrar agora? Então não fica de fora.</h2>
+    <p class="lead">Recebe <b>“Os 3 vazamentos do seu mês”</b> grátis e entra para os avisos: <b>lançamentos, módulos novos, atualizações e sistemas</b> do Motoristas chegam primeiro para quem está na lista. O resto fica sabendo depois — pelo grupo, reclamando.</p>
+    <a class="wa-btn" href="#lead-form" data-wa-pending="1">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.16 6.46 6.6 2.02 12.05 2.02c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
+      Receber no WhatsApp
+    </a>
+    <p class="alt">Prefere e-mail? <a href="#receba">Deixa teu contato no formulário</a> — leva 20 segundos.</p>
+    <p class="lead-consent" style="color:#5c4700">Você recebe a isca e avisos de lançamentos e atualizações do Motoristas. Sem spam. Saia quando quiser.</p>
   </div>
 </section>
 
@@ -557,7 +656,7 @@ footer .wrap{display:grid;gap:10px}
 
 <div class="sticky">
   <div class="p"><b>R$ 47</b><span>pré-venda até 25/12</span></div>
-  <a class="cta" href="https://pay.kiwify.com.br/LSO3uz3">Quero saber meu lucro/hora</a>
+  <a class="cta" href="https://pay.kiwify.com.br/LSO3uz3">Descobre teu lucro/hora</a>
 </div>
 
 <script>
@@ -576,6 +675,43 @@ footer .wrap{display:grid;gap:10px}
     else hint.textContent='Acima dos R$ 16,00/h dos demais motoristas (IBGE). Bom. Agora a pergunta é: esse número se sustenta todo mês, ou foi uma semana boa? O painel em 7 dias responde.';
   }
   sobra.addEventListener('input',calc); horas.addEventListener('input',calc);
+})();
+// Captura de leads: validação + envio
+(function(){
+  var form=document.getElementById('lead-form');
+  if(!form) return;
+  var err=document.getElementById('lead-err'), ok=document.getElementById('lead-ok');
+  function fail(input,msg){
+    input.setAttribute('aria-invalid','true');
+    err.textContent=msg; err.style.display='block'; input.focus();
+  }
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    err.style.display='none';
+    var nome=form.elements['entry.692135819'], whats=form.elements['entry.1182355553'], email=form.elements['entry.1502753573'];
+    [nome,whats,email].forEach(function(i){i.removeAttribute('aria-invalid');});
+    if(nome.value.trim().length<2) return fail(nome,'Escreve teu nome para a gente saber com quem está falando.');
+    var digits=whats.value.replace(/\D/g,'');
+    if(digits.length===12||digits.length===13) digits=digits.replace(/^55/,'');
+    if(digits.length<10||digits.length>11) return fail(whats,'Confere o WhatsApp: precisa do DDD + número. Ex.: (21) 99999-9999.');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) return fail(email,'Confere o e-mail: parece incompleto. Ex.: voce@email.com.');
+    var btn=form.querySelector('button[type=submit]');
+    btn.disabled=true; btn.textContent='Enviando…';
+    function done(){
+      form.style.display='none';
+      ok.style.display='block';
+      ok.scrollIntoView({behavior:'smooth',block:'center'});
+    }
+    var action=form.getAttribute('action');
+    if(!action||action.indexOf('__')===0){ done(); return; }
+    fetch(action,{method:'POST',body:new FormData(form),mode:'no-cors'})
+      .then(done)
+      .catch(function(){
+        btn.disabled=false; btn.textContent='Quero receber';
+        err.textContent='Não foi possível enviar agora. Tenta de novo ou chama no WhatsApp.';
+        err.style.display='block';
+      });
+  });
 })();
 // Contagem da pré-venda
 (function(){
