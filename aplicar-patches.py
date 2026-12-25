@@ -9,3 +9,6 @@ wa = "https://wa.me/5521999776263?text=" + urllib.parse.quote("QUERO OS 3 VAZAME
 h = h.replace('href="__WHATSAPP_LINK__"', f'href="{wa}" target="_blank" rel="noopener"')
 p.write_text(h)
 print("patches ok")
+
+# Fase 0 (25/12): hero alinhado + UTM/fbclid ate o checkout — reaplicar apos rebuild do Space
+# (ver commit "Fase 0: placeholders fechados, hero alinhado, UTM/fbclid no checkout")

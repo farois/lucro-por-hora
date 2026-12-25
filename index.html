@@ -295,7 +295,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&
       </div>
       <a class="cta cta-col" href="https://pay.kiwify.com.br/LSO3uz3">Descobre teu lucro por hora<small>Pagamento seguro via Kiwify · Pix, cartão ou boleto</small></a>
       <ul class="checks">
-        <li>Acesso imediato: boas-vindas, ativação, M0 e M4 já liberados</li>
+        <li>Acesso imediato: turma completa M0 a M5, com quiz em cada capítulo</li>
         <li>12 meses de app incluídos — sem cartão, sem cobrança automática</li>
         <li>Garantia de 7 dias: não serviu, reembolso total</li>
       </ul>
@@ -740,6 +740,19 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&
     el.textContent='Faltam '+d+(d===1?' dia':' dias')+', '+h+'h e '+m+'min para o preço subir para R$ 67. Quem entra depois paga mais pelo mesmo pacote.';
   }
   tick(); setInterval(tick,60000);
+})();
+</script>
+<script>
+// Preserva UTM/fbclid da URL ate o checkout da Kiwify (atribuicao)
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var keep=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'];
+  var qs=[];
+  keep.forEach(function(k){ if(params.get(k)) qs.push(k+'='+encodeURIComponent(params.get(k))); });
+  if(!qs.length) return;
+  document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){
+    a.href=a.href+(a.href.indexOf('?')>-1?'&':'?')+qs.join('&');
+  });
 })();
 </script>
 </body>
